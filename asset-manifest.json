@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Tictactoe-Tillit/static/css/main.7bb72027.css",
+    "main.js": "/Tictactoe-Tillit/static/js/main.3690f921.js",
+    "index.html": "/Tictactoe-Tillit/index.html",
+    "main.7bb72027.css.map": "/Tictactoe-Tillit/static/css/main.7bb72027.css.map",
+    "main.3690f921.js.map": "/Tictactoe-Tillit/static/js/main.3690f921.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7bb72027.css",
+    "static/js/main.3690f921.js"
+  ]
+}
