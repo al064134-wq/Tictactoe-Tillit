@@ -2,12 +2,12 @@
   "name": "tic-tac-toe-kevin",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://github.com/al064134-wq/Tictactoe",
+  "homepage": "https://al064134-wq.github.io/Tictactoe-Tillit",
   "dependencies": {
+    "gh-pages": "^5.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-scripts": "5.0.1",
-    "gh-pages": "^5.0.0"
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
@@ -16,7 +16,6 @@
     "deploy": "gh-pages -d build",
     "test": "react-scripts test --env=jsdom --watchAll=false",
     "eject": "react-scripts eject"
-    
   },
   "browserslist": {
     "production": [
